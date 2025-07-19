@@ -12,7 +12,7 @@ I started writing this wiki as a more in-depth instructions on how to utilise th
 
 ## Configuring
 ### LDtkConfig
-Call `LDtkConfig()` with the desired changes to the default configuration found in `global.__ldtk_config`, .
+Call `LDtkConfig()` with your custom configuration struct to overwrite their default values found in `global.__ldtk_config` within the 'LDtkParser' script.
 
 >Syntax:  
 ```LDtkConfig(struct);```
