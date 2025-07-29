@@ -4,15 +4,16 @@ I started writing this wiki as a more in-depth instructions on how to utilise th
 # Getting Started
 ## Setting Up
 1. Import the LDtkParser project template into Gamemaker.
-2. Save your LDtk file within the datafiles (Included Files) folder of your project.
-3. Ensure that the LDtkConfig() file points to the LDtk file.
-4. Finish configuring the parser and mappings.
-5. Place the `oLDtk` object within a room.
-6. Have fun!
+2. Place the `oLDtk` object within a room.
+3. Save your LDtk file within the datafiles (Included Files) folder of your project.
+4. Alter global.ldtk.config to your liking.
+5. Call ldtk_load_file() to async load the level into the session.
+6. Use either ldtk_generate_world or ldtk_generate_room to finish importing from LDTK.
+7. Have fun!
 
 ## Configuring
 ### LDtkConfig
-Call `LDtkConfig()` with your custom configuration struct to overwrite their default values found in `global.__ldtk_config` within the 'LDtkParser' script.
+Call `ldtk_config()` with your custom configuration struct to overwrite their default values found in `global.__ldtk_config` within the 'LDtkParser' script.
 
 >Syntax:  
 ```LDtkConfig(struct);```
